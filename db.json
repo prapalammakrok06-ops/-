@@ -1,0 +1,255 @@
+{
+  "System_Config": {
+    "org_name": "การประปาหมู่บ้านลำมะโกรก",
+    "current_billing": "2569-06",
+    "current_deposit_date": "30/06/2569"
+  },
+  "Users": [
+    {
+      "username": "admin",
+      "password": "admin1234",
+      "fullname": "นุ แอดมินระบบ",
+      "role": "Admin",
+      "assigned_route": "All",
+      "status": "Active",
+      "phone": "081-234-5678"
+    },
+    {
+      "username": "collector1",
+      "password": "1234",
+      "fullname": "สมชาย คนขยัน",
+      "role": "Collector",
+      "assigned_route": "สายตรง",
+      "status": "Active",
+      "phone": "089-876-5432"
+    },
+    {
+      "username": "collector2",
+      "password": "1234",
+      "fullname": "สมหญิง รักงาน",
+      "role": "Collector",
+      "assigned_route": "สายข้างวัด",
+      "status": "Active",
+      "phone": "082-345-6789"
+    }
+  ],
+  "Customers": [
+    {
+      "customer_id": "01-001",
+      "fullname": "นายสมาน สำราญกิจ",
+      "house_number": "12",
+      "village_no": "6",
+      "route_name": "สายตรง",
+      "customer_type": "ทั่วไป",
+      "maintenance_fee": 20,
+      "status": "ใช้น้ำ"
+    },
+    {
+      "customer_id": "01-002",
+      "fullname": "นางสมศรี สร้อยดี",
+      "house_number": "14/1",
+      "village_no": "6",
+      "route_name": "สายตรง",
+      "customer_type": "ทั่วไป",
+      "maintenance_fee": 20,
+      "status": "ใช้น้ำ"
+    },
+    {
+      "customer_id": "01-003",
+      "fullname": "นายดีเด่น เน้นงาน",
+      "house_number": "25",
+      "village_no": "6",
+      "route_name": "สายตรง",
+      "customer_type": "ทั่วไป",
+      "maintenance_fee": 20,
+      "status": "ใช้น้ำ"
+    },
+    {
+      "customer_id": "02-001",
+      "fullname": "พระอธิการอุ่น จิตตสุโภ",
+      "house_number": "1",
+      "village_no": "6",
+      "route_name": "สายข้างวัด",
+      "customer_type": "ทั่วไป",
+      "maintenance_fee": 20,
+      "status": "ใช้น้ำ"
+    },
+    {
+      "customer_id": "02-002",
+      "fullname": "นายสนั่น เมืองนอน",
+      "house_number": "45",
+      "village_no": "6",
+      "route_name": "สายข้างวัด",
+      "customer_type": "ทั่วไป",
+      "maintenance_fee": 20,
+      "status": "ใช้น้ำ"
+    },
+    {
+      "customer_id": "03-001",
+      "fullname": "นางพิมพา พรประเสริฐ",
+      "house_number": "88",
+      "village_no": "6",
+      "route_name": "สายหลังโรงเรียน",
+      "customer_type": "ทั่วไป",
+      "maintenance_fee": 20,
+      "status": "ใช้น้ำ"
+    },
+    {
+      "customer_id": "03-002",
+      "fullname": "นายชูชาติ รักชาติ",
+      "house_number": "92/3",
+      "village_no": "6",
+      "route_name": "สายหลังโรงเรียน",
+      "customer_type": "ทั่วไป",
+      "maintenance_fee": 20,
+      "status": "ใช้น้ำ"
+    },
+    {
+      "customer_id": "04-001",
+      "fullname": "นายอนันต์ อู่ทอง",
+      "house_number": "101",
+      "village_no": "6",
+      "route_name": "สายวังพิกุล",
+      "customer_type": "ทั่วไป",
+      "maintenance_fee": 20,
+      "status": "ใช้น้ำ"
+    },
+    {
+      "customer_id": "04-002",
+      "fullname": "นางวันดี มีสุข",
+      "house_number": "105",
+      "village_no": "6",
+      "route_name": "สายวังพิกุล",
+      "customer_type": "ทั่วไป",
+      "maintenance_fee": 20,
+      "status": "ใช้น้ำ"
+    }
+  ],
+  "Meter_Readings": [
+    {
+      "bill_id": "2569-04-01-001",
+      "customer_id": "01-001",
+      "billing_period": "2569-04",
+      "route_name": "สายตรง",
+      "previous_reading": 100,
+      "current_reading": 125,
+      "units_used": 25,
+      "water_amount": 250,
+      "service_fee": 20,
+      "other_fee": 0,
+      "vat_amount": 0,
+      "total_amount": 0,
+      "recorded_at": "2026-04-28 09:30:15",
+      "recorder_by": "สมชาย คนขยัน",
+      "payment_status": "ชำระแล้ว",
+      "reading_remark": "{\"paid_in_period\":\"2569-04\",\"cash_details\":{\"current_month_paid\":270,\"arrears_collected_paid\":0,\"grand_total_cash\":270,\"remaining_balance\":0}}",
+      "print_count": 1
+    },
+    {
+      "bill_id": "2569-05-01-001",
+      "customer_id": "01-001",
+      "billing_period": "2569-05",
+      "route_name": "สายตรง",
+      "previous_reading": 125,
+      "current_reading": 140,
+      "units_used": 15,
+      "water_amount": 150,
+      "service_fee": 20,
+      "other_fee": 0,
+      "vat_amount": 0,
+      "total_amount": 170,
+      "recorded_at": "2026-05-28 10:15:22",
+      "recorder_by": "สมชาย คนขยัน",
+      "payment_status": "ค้างชำระ",
+      "reading_remark": "",
+      "print_count": 1
+    },
+    {
+      "bill_id": "2569-05-01-002",
+      "customer_id": "01-002",
+      "billing_period": "2569-05",
+      "route_name": "สายตรง",
+      "previous_reading": 80,
+      "current_reading": 95,
+      "units_used": 15,
+      "water_amount": 150,
+      "service_fee": 20,
+      "other_fee": 0,
+      "vat_amount": 0,
+      "total_amount": 0,
+      "recorded_at": "2026-05-28 11:22:45",
+      "recorder_by": "สมชาย คนขยัน",
+      "payment_status": "ชำระแล้ว",
+      "reading_remark": "{\"paid_in_period\":\"2569-05\",\"cash_details\":{\"current_month_paid\":170,\"arrears_collected_paid\":0,\"grand_total_cash\":170,\"remaining_balance\":0}}",
+      "print_count": 1
+    },
+    {
+      "bill_id": "2569-05-02-001",
+      "customer_id": "02-001",
+      "billing_period": "2569-05",
+      "route_name": "สายข้างวัด",
+      "previous_reading": 310,
+      "current_reading": 332,
+      "units_used": 22,
+      "water_amount": 220,
+      "service_fee": 20,
+      "other_fee": 0,
+      "vat_amount": 0,
+      "total_amount": 0,
+      "recorded_at": "2026-05-29 08:44:11",
+      "recorder_by": "สมหญิง รักงาน",
+      "payment_status": "ชำระแล้ว",
+      "reading_remark": "{\"paid_in_period\":\"2569-05\",\"cash_details\":{\"current_month_paid\":240,\"arrears_collected_paid\":0,\"grand_total_cash\":240,\"remaining_balance\":0}}",
+      "print_count": 1
+    },
+    {
+      "bill_id": "2569-05-02-002",
+      "customer_id": "02-002",
+      "billing_period": "2569-05",
+      "route_name": "สายข้างวัด",
+      "previous_reading": 150,
+      "current_reading": 172,
+      "units_used": 22,
+      "water_amount": 220,
+      "service_fee": 20,
+      "other_fee": 0,
+      "vat_amount": 0,
+      "total_amount": 240,
+      "recorded_at": "2026-05-29 09:12:00",
+      "recorder_by": "สมหญิง รักงาน",
+      "payment_status": "ค้างชำระ",
+      "reading_remark": "",
+      "print_count": 0
+    }
+  ],
+  "Finances": [
+    {
+      "timestamp": "28/05/2569 16:30:22",
+      "period": "2569-05",
+      "type": "รายรับ",
+      "category": "รายได้ค่าน้ำประปาหมู่บ้าน",
+      "amount": 680,
+      "details": "ยอดเก็บเงินสดงวด 2569-05",
+      "recorder": "นุ แอดมินระบบ"
+    },
+    {
+      "timestamp": "28/05/2569 17:00:00",
+      "period": "2569-05",
+      "type": "รายจ่าย",
+      "category": "ค่าไฟฟ้าสถานีสูบน้ำ",
+      "amount": 320,
+      "details": "ค่าไฟสถานีสูบน้ำเดือน พ.ค.",
+      "recorder": "นุ แอดมินระบบ"
+    }
+  ],
+  "Logs": [
+    {
+      "timestamp": "2026-06-29T05:31:00.000Z",
+      "actionType": "System_Init",
+      "user": "System",
+      "details": "เปิดระบบประปาหมู่บ้านลำมะโกรก",
+      "moreInfo": "เริ่มต้นระบบจำลอง"
+    }
+  ],
+  "Archive": {}
+}
